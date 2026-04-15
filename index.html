@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+    <section class="header">
+          <nav>
+            <a href="index.html">
+             <img src="img/logo.png" alt="">
+            </a>
+            <div class="nav-links" id="navLinks">
+                <i class="fa-solid fa-xmark" onclick="hideMenu()"></i>
+                <ul>
+                    <li>
+                        <a href="#">Home</a>
+                    </li>
+                    <li>
+                        <a href="">About</a>
+                    </li>
+                    <li><a href="">Blog</a></li>
+                    <li><a href="">Payment</a></li>
+                    <li><a href="">Contact</a></li>
+                </ul>
+
+            </div>
+
+    <i class="fa-solid fa-bars" onclick="showMenu()"></i>
+          </nav>
+
+
+    <div class="text-box">
+
+        <h1>Worlds Biggest University</h1>
+        <p>
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Culpa cumque suscipit repellendus reprehenderit ea minima saepe consequuntur accusantium eveniet quod! Tenetur nihil earum tempore temporibus, beatae quasi molestias repellat iure!
+        </p>
+        <a href="" class="hero-btn">Visit us to know more</a>
+    </div>
+    </section>
+
+
+<!--Course-->
+<section class="course">
+    <h1>Corses We offer</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum provident dolore aut officia animi soluta! Minima, quidem. Alias quae consequuntur iure hic nihil molestias. Incidunt fuga architecto autem iure dolorem cumque tempore, eaque labore, excepturi mollitia minus, adipisci dolore ducimus. Minus, nulla nostrum architecto illo pariatur suscipit repellat natus nam?</p>
+
+    <div class="row">
+        <div class="course-col">
+            <h1>MSC (CSE, ICT) Admission Courses</h1>
+            <hr>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Natus aliquam laborum provident itaque autem velit labore debitis ratione pariatur omnis laudantium iste doloribus vel eaque deleniti quod dolorem qui cumque obcaecati eligendi, impedit hic eveniet facilis. Nemo vero omnis aliquam blanditiis quos id, atque illo. Eius consequatur corrupti iste atque assumenda excepturi vitae temporibus aliquam quae sit odit reiciendis incidunt rem, recusandae sed expedita libero quis dolore magni ducimus unde neque nam praesentium culpa. Vel fugiat corrupti reprehenderit veniam aspernatur deleniti id amet odit ea quis, praesentium ipsum explicabo, placeat enim quia molestiae maxime? Impedit quae delectus perspiciatis illum cupiditate nostrum repudiandae id minima maxime qui, voluptatum soluta. Reprehenderit architecto quo expedita ea quidem optio aliquid eum qui cum est quaerat pariatur veritatis, dolorum at rerum odit nulla earum fuga rem saepe quos? Molestiae commodi eveniet asperiores assumenda? Reprehenderit iste similique adipisci necessitatibus iure cupiditate expedita, dolor culpa nam quidem.</p>
+        </div>
+
+        <div class="course-col">
+            <h1>Govt CSE/IT Job Preparation Courses</h1>
+            <hr>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Natus aliquam laborum provident itaque autem velit labore debitis ratione pariatur omnis laudantium iste doloribus vel eaque deleniti quod dolorem qui cumque obcaecati eligendi, impedit hic eveniet facilis. Nemo vero omnis aliquam blanditiis quos id, atque illo. Eius consequatur corrupti iste atque assumenda excepturi vitae temporibus aliquam quae sit odit reiciendis incidunt rem, recusandae sed expedita libero quis dolore magni ducimus unde neque nam praesentium culpa. Vel fugiat corrupti reprehenderit veniam aspernatur deleniti id amet odit ea quis, praesentium ipsum explicabo, placeat enim quia molestiae maxime? Impedit quae delectus perspiciatis illum cupiditate nostrum repudiandae id minima maxime qui, voluptatum soluta. Reprehenderit architecto quo expedita ea quidem optio aliquid eum qui cum est quaerat pariatur veritatis, dolorum at rerum odit nulla earum fuga rem saepe quos? Molestiae commodi eveniet asperiores assumenda? Reprehenderit iste similique adipisci necessitatibus iure cupiditate expedita, dolor culpa nam quidem.</p>
+
+        </div>
+
+
+        <div class="course-col">
+            <h1>Career Consultancy Services</h1>
+            <hr>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Natus aliquam laborum provident itaque autem velit labore debitis ratione pariatur omnis laudantium iste doloribus vel eaque deleniti quod dolorem qui cumque obcaecati eligendi, impedit hic eveniet facilis. Nemo vero omnis aliquam blanditiis quos id, atque illo. Eius consequatur corrupti iste atque assumenda excepturi vitae temporibus aliquam quae sit odit reiciendis incidunt rem, recusandae sed expedita libero quis dolore magni ducimus unde neque nam praesentium culpa. Vel fugiat corrupti reprehenderit veniam aspernatur deleniti id amet odit ea quis, praesentium ipsum explicabo, placeat enim quia molestiae maxime? Impedit quae delectus perspiciatis illum cupiditate nostrum repudiandae id minima maxime qui, voluptatum soluta. Reprehenderit architecto quo expedita ea quidem optio aliquid eum qui cum est quaerat pariatur veritatis, dolorum at rerum odit nulla earum fuga rem saepe quos? Molestiae commodi eveniet asperiores assumenda? Reprehenderit iste similique adipisci necessitatibus iure cupiditate expedita, dolor culpa nam quidem.</p>
+            
+        </div>
+    </div>
+
+</section>
+
+
+
+
+    <script>
+        var navLinks= document.getElementById("navLinks");
+        function showMenu()
+        {
+            navLinks.style.right="0";
+        }
+
+        function hideMenu()
+        {
+            navLinks.style.right="-200px";
+        }
+    </script>
+    
+</body>
+</html>
